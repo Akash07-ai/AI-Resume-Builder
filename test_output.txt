@@ -1,0 +1,19 @@
+🧪 Starting ATS Score Tests...
+
+✅ Empty Resume: Expected 0, Got 0
+✅ Name Only: Expected 10, Got 10
+✅ Name + Email: Expected 20, Got 20
+✅ With Summary: Expected 30, Got 30
+✅ With Experience: Expected 45, Got 45
+✅ With Education: Expected 55, Got 55
+✅ With 5 Skills: Expected 65, Got 65
+✅ With Project: Expected 75, Got 75
+✅ With Phone: Expected 80, Got 80
+✅ With LinkedIn: Expected 85, Got 85
+✅ With GitHub: Expected 90, Got 90
+✅ Full Resume: Expected 100, Got 100
+
+📊 Test Results: 12 passed, 0 failed
+✨ Pass Rate: 100.0%
+
+🎉 All tests passed! ATS scoring is working correctly.
